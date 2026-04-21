@@ -1,0 +1,45 @@
+{
+  "itemGroup.currency": "Currency",
+
+  "item.currency.currency_1": "1",
+  "item.currency.currency_5": "5",
+  "item.currency.currency_10": "10",
+  "item.currency.currency_100": "100",
+  "item.currency.currency_bag": "Currency Bag",
+
+  "item.currency.currency_bag.tooltip.open": "Right-click: open a 1x9 currency bag",
+  "item.currency.currency_bag.tooltip.slots": "Used slots: %s / %s",
+
+  "key.categories.currency": "Currency",
+  "key.currency.open_trade": "Open trade quote",
+  "key.currency.accept_trade": "Accept looked-at quote",
+
+  "screen.currency.trade_offer": "Trade Quote",
+  "screen.currency.trade_offer.desc": "Quote the item in your main hand for a currency price.",
+  "screen.currency.trade_offer.current_item": "Current item",
+  "screen.currency.trade_offer.price": "Price",
+  "screen.currency.trade_offer.price_hint": "Enter a number",
+  "screen.currency.trade_offer.publish": "Publish",
+  "screen.currency.trade_offer.clear": "Clear quote",
+
+  "message.currency.trade.need_item": "Hold the item you want to quote in your main hand.",
+  "message.currency.trade.invalid_price": "The price must be greater than 0.",
+  "message.currency.trade.offer_created": "Quoted %s for %s.",
+  "message.currency.trade.offer_cleared": "Trade quote cleared.",
+  "message.currency.trade.look_at_player": "Look at a nearby player with a quote.",
+  "message.currency.trade.no_offer": "That player has no active quote.",
+  "message.currency.trade.too_far": "You need to stand closer to trade.",
+  "message.currency.trade.not_enough_money": "You do not have enough currency.",
+  "message.currency.trade.sold_out": "The quoted item is no longer available.",
+  "message.currency.trade.success_buy": "Bought %s for %s.",
+  "message.currency.trade.success_sell": "Sold %s for %s to %s.",
+  "message.currency.trade.tag": "Selling %s for %s",
+
+  "currency.configuration.title": "Currency Configs",
+  "currency.configuration.section.currency.common.toml": "Currency Configs",
+  "currency.configuration.section.currency.common.toml.title": "Currency Configs",
+  "currency.configuration.items": "Item List",
+  "currency.configuration.logDirtBlock": "Log Dirt Block",
+  "currency.configuration.magicNumberIntroduction": "Magic Number Text",
+  "currency.configuration.magicNumber": "Magic Number"
+}

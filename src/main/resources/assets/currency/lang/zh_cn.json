@@ -1,0 +1,45 @@
+{
+  "itemGroup.currency": "货币",
+
+  "item.currency.currency_1": "1",
+  "item.currency.currency_5": "5",
+  "item.currency.currency_10": "10",
+  "item.currency.currency_100": "100",
+  "item.currency.currency_bag": "货币收纳袋",
+
+  "item.currency.currency_bag.tooltip.open": "右键：打开 1x9 货币收纳袋",
+  "item.currency.currency_bag.tooltip.slots": "已用格数：%s / %s",
+
+  "key.categories.currency": "货币",
+  "key.currency.open_trade": "打开报价界面",
+  "key.currency.accept_trade": "接受正在看的报价",
+
+  "screen.currency.trade_offer": "交易报价",
+  "screen.currency.trade_offer.desc": "把主手物品挂成一个货币报价。",
+  "screen.currency.trade_offer.current_item": "当前物品",
+  "screen.currency.trade_offer.price": "价格",
+  "screen.currency.trade_offer.price_hint": "输入数字",
+  "screen.currency.trade_offer.publish": "发布报价",
+  "screen.currency.trade_offer.clear": "取消报价",
+
+  "message.currency.trade.need_item": "请先把要报价的物品拿在主手。",
+  "message.currency.trade.invalid_price": "报价必须大于 0。",
+  "message.currency.trade.offer_created": "已发布报价：%s，价格 %s。",
+  "message.currency.trade.offer_cleared": "报价已取消。",
+  "message.currency.trade.look_at_player": "请看着附近一个有报价的玩家。",
+  "message.currency.trade.no_offer": "该玩家当前没有报价。",
+  "message.currency.trade.too_far": "你需要靠近对方才能交易。",
+  "message.currency.trade.not_enough_money": "你的货币不够。",
+  "message.currency.trade.sold_out": "这个报价对应的物品已经没了。",
+  "message.currency.trade.success_buy": "你已购买 %s，花费 %s。",
+  "message.currency.trade.success_sell": "你已把 %s 以 %s 卖给 %s。",
+  "message.currency.trade.tag": "出售 %s，价格 %s",
+
+  "currency.configuration.title": "货币模组配置",
+  "currency.configuration.section.currency.common.toml": "货币模组配置",
+  "currency.configuration.section.currency.common.toml.title": "货币模组配置",
+  "currency.configuration.items": "物品列表",
+  "currency.configuration.logDirtBlock": "记录泥土方块",
+  "currency.configuration.magicNumberIntroduction": "魔法数字前缀",
+  "currency.configuration.magicNumber": "魔法数字"
+}

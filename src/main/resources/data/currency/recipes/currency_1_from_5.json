@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "item": "currency:currency_5"
+    }
+  ],
+  "result": {
+    "id": "currency:currency_1",
+    "count": 5
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    "currency:currency_1",
+    "currency:currency_5",
+    "currency:currency_10",
+    "currency:currency_100"
+  ]
+}
